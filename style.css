@@ -1,0 +1,73 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: black;
+    color: white;
+}
+
+h1{
+    color: aqua;
+}
+
+a{
+    color: rgb(65, 67, 175);
+    font-size: 20px;
+}
+
+a:hover{
+    color: orange;
+    font-size: 26px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-style: italic;
+}
+
+p:not(:first-of-type) {
+    color:orange;
+
+}
+
+p:hover{
+    color: rgb(16, 16, 199);
+}
+
+ul > li{
+    font-weight: bolder;
+}
+
+h1+p{
+    background-color: rgb(111, 199, 29);
+    padding: 10px;
+    border-radius: 10px;
+    color: rgb(179, 25, 171);
+    font-size: 25px;
+
+}
+
+
+ul li:hover{
+    color: aquamarine;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-style: italic;
+}
+
+ul li:nth-child(2) {
+    background-color: rgb(192, 181, 181);
+}
+
+p:not(:first-of-type) {
+    text-decoration: underline;
+    font-size: 20px;
+}
+
+ul li::before {
+    content: "🚀";
+}
+
+a::after{
+    content: "🛰️";
+    font-size: 27px;
+}
+
+p::first-letter{
+    font-size: 200%;
+    color:blueviolet
+}
